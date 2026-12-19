@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "apk": "https://github.com/Dialsoft/phonescout-releases/releases/download/v0.1.0/PhoneScout.apk",
+  "apk": "https://github.com/Dialsoft/phonescout-releases/raw/main/PhoneScout-0.1.0.apk",
   "sha256": "3854c2fb8732f49b4b85aef5d1dfc6abdc7c5172bdc64d0a26caba7109b02289",
   "notes": "First test version."
 }
