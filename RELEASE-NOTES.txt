@@ -1,0 +1,13 @@
+Version 0.1.0 (December 2026) - first test version
+
+- Control an Android phone (Android 8 or newer) with the Remote Desktop client built into Windows. Nothing to install on the PC.
+- Nobody has to approve connections on the phone: you sign in with your own user name and password.
+- Starts by itself after the phone restarts.
+- Mouse: tap, long-press, drag, wheel to scroll, right-click for Back, middle-click for Home.
+- Strip of buttons beside the picture: Back, Home, Recent apps, Notifications, Quick settings, your chosen app, Wake, Power menu, Disconnect.
+- Typing from the PC, with an optional Phone Scout keyboard that works everywhere.
+- Turning the phone re-arranges the picture without disconnecting.
+- Only local network addresses are let in unless you change that, and wrong passwords lead to a lock-out.
+- Light and dark mode, activity log, automatic updates.
+
+Not in this version: sound, copy and paste between PC and phone, and file transfer. Typing assumes a US keyboard.
